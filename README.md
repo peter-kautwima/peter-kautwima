@@ -1,4 +1,4 @@
-# Peter Kautwima
+# Peter Heita Kautwima
 
 **Software Engineer — Frontend & Machine Learning / AI**
 
